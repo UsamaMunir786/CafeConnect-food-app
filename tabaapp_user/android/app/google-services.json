@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "79596849742",
+    "project_id": "foodapp-b01bf",
+    "storage_bucket": "foodapp-b01bf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:79596849742:android:5ae7ec3d4fe869051fd11f",
+        "android_client_info": {
+          "package_name": "com.example.tabaapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJKEE6RLV2fMP6-OO8hxqmewTl7uRk5Aw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
